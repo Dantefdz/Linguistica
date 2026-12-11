@@ -6,42 +6,42 @@
 <meta name="theme-color" content="#101b2a">
 <title>Linguistics — Interactive Mind Map</title>
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#111c2d;--line:#26364c;--muted:#9aaac0;--text:#f3f6fb;--accent:#80e0c1}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#243858 0%,var(--bg) 58%);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+:root{color-scheme:light;--bg:#f7f2fc;--panel:#fffaff;--line:#e6dcf1;--muted:#756985;--text:#322440;--accent:#a78ad8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#eadcf7 0%,var(--bg) 58%);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
 header{max-width:1440px;margin:auto;padding:28px 28px 16px;display:flex;justify-content:space-between;align-items:flex-end;gap:22px}
 .eyebrow{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
 h1{font-size:clamp(30px,4vw,48px);line-height:1.05;margin:9px 0 8px;letter-spacing:-.04em}
-.lead{max-width:690px;color:#bdc9da;margin:0}
-.pill{border:1px solid #35445a;color:#cfdae9;border-radius:99px;padding:8px 12px;font-size:12px;white-space:nowrap}
+.lead{max-width:690px;color:#6d607c;margin:0}
+.pill{border:1px solid #ddd0ec;color:#665778;border-radius:99px;padding:8px 12px;font-size:12px;white-space:nowrap}
 main{max-width:1440px;margin:auto;padding:12px 28px 44px}
-.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;padding:13px;background:#111c2dce;border:1px solid #25364e;border-radius:16px 16px 0 0}
-.toolbar button,.toolbar input{font:inherit;color:var(--text);background:#19263a;border:1px solid #35465f;border-radius:10px;padding:9px 12px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;padding:13px;background:#fffaffd9;border:1px solid #e7ddf1;border-radius:16px 16px 0 0}
+.toolbar button,.toolbar input{font:inherit;color:var(--text);background:#f4eef9;border:1px solid #d9cce9;border-radius:10px;padding:9px 12px}
 .toolbar button{cursor:pointer;font-size:13px;font-weight:650;transition:background .15s,border .15s}
-.toolbar button:hover{background:#263854;border-color:#6b829f}
-.toolbar button.primary{background:#1d6358;border-color:#3d9885}
+.toolbar button:hover{background:#ebe1f4;border-color:#b59bd7}
+.toolbar button.primary{background:#ddccef;border-color:#b39ad6}
 .toolbar input{min-width:210px;flex:1;outline:none}
 .toolbar input:focus{border-color:var(--accent);box-shadow:0 0 0 2px #80e0c122}
 #status{margin-left:auto;color:var(--muted);font-size:12px}
-.map-shell{height:min(72vh,820px);min-height:540px;position:relative;overflow:hidden;background:linear-gradient(145deg,#101a29f2,#101a29df);border:1px solid #25364e;border-top:0;border-radius:0 0 16px 16px;box-shadow:0 24px 80px #0005;touch-action:none}
+.map-shell{height:min(72vh,820px);min-height:540px;position:relative;overflow:hidden;background:linear-gradient(145deg,#fffaff,#f8f3fc);border:1px solid #e6dcf1;border-top:0;border-radius:0 0 16px 16px;box-shadow:0 24px 80px #0005;touch-action:none}
 svg{width:100%;height:100%;display:block;cursor:grab;user-select:none}svg:active{cursor:grabbing}
-.link{fill:none;stroke:#52647e;stroke-width:2;opacity:.78}
-.node rect{fill:#18263a;stroke:#42536d;stroke-width:1.5;rx:15;transition:filter .15s,stroke .15s,fill .15s}
+.link{fill:none;stroke:#c7b6de;stroke-width:2;opacity:.78}
+.node rect{fill:#fffaff;stroke:#cbb9df;stroke-width:1.5;rx:15;transition:filter .15s,stroke .15s,fill .15s}
 .node:hover rect,.node:focus rect{stroke:#f2f7ff;stroke-width:2.5;filter:drop-shadow(0 5px 12px #0007);outline:none}
-.node{cursor:pointer}.node .title{fill:#f5f7fb;font-size:15px;font-weight:750}.node .detail{fill:#b2c0d3;font-size:11px}
-.node .hint{fill:#d5e1ef;font-size:10px;font-weight:750;letter-spacing:.07em}
-.node.root rect{fill:#20394c;stroke:#80e0c1;stroke-width:2.5}
-.node.match rect{stroke:#ffdc83;stroke-width:3;filter:drop-shadow(0 0 10px #ffdc8366)}
+.node{cursor:pointer}.node .title{fill:#3b2c4c;font-size:15px;font-weight:750}.node .detail{fill:#756985;font-size:11px}
+.node .hint{fill:#80659e;font-size:10px;font-weight:750;letter-spacing:.07em}
+.node.root rect{fill:#eee5f8;stroke:#a78ad8;stroke-width:2.5}
+.node.match rect{stroke:#d4b5ed;stroke-width:3;filter:drop-shadow(0 0 10px #cbb1e866)}
 .node.dim{opacity:.17}
 .source-mark{fill:#91a5bf;font-size:9px;font-weight:700}
 .legend{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
-.legend span{display:inline-flex;align-items:center;gap:7px;color:#c4d0df;font-size:12px;background:#111c2d;border:1px solid #25364e;border-radius:99px;padding:6px 10px}
+.legend span{display:inline-flex;align-items:center;gap:7px;color:#625475;font-size:12px;background:#fffaff;border:1px solid #e6dcf1;border-radius:99px;padding:6px 10px}
 .dot{width:8px;height:8px;border-radius:50%}
-.sources{margin-top:16px;background:#111c2d;border:1px solid #25364e;border-radius:14px;padding:14px 17px;color:#bdc9da}
-.sources summary{cursor:pointer;font-weight:700;color:#edf3fb}
+.sources{margin-top:16px;background:#fffaff;border:1px solid #e6dcf1;border-radius:14px;padding:14px 17px;color:#6d607c}
+.sources summary{cursor:pointer;font-weight:700;color:#49375d}
 .sources ol{margin:10px 0 0;padding-left:22px;display:grid;gap:7px}
 .sources li{font-size:13px}
 .sources small{display:block;color:var(--muted)}
-footer{color:#8292a8;font-size:11px;margin:18px 2px}
+footer{color:#837791;font-size:11px;margin:18px 2px}
 @media(max-width:740px){header{padding:22px 17px 13px;display:block}main{padding:10px 12px 28px}.pill{display:inline-block;margin-top:15px}.map-shell{height:66vh;min-height:470px}.toolbar{border-radius:14px 14px 0 0}.toolbar input{order:0;flex-basis:100%}#status{width:100%;margin:2px 0 0}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
@@ -71,7 +71,7 @@ footer{color:#8292a8;font-size:11px;margin:18px 2px}
 <footer>Keyboard: Tab to a node, then Enter or Space to open or close it. Download SVG for a scalable image, PNG for a quick preview, or JSON for the editable concept data.</footer>
 </main>
 <script>
-const palette=['#72d6b4','#91a9ff','#ffb86c','#ef8eaa','#b9a3ff','#73d9e3','#e6d176','#f28e74'];
+const palette=['#b9a1df','#c7b3e8','#ad96d4','#d1bee9','#b8a8d8','#ddc9ef','#c5b4e1','#e5d5f2'];
 const readings=[
 {id:'radford',title:'Grammar & syntax',detail:'Radford · Chapter 1',source:'Radford (2016)',color:palette[0],children:[
 {title:'What grammar describes',detail:'The regular system behind words and sentences',children:[
@@ -208,7 +208,7 @@ document.getElementById('reset').onclick=()=>{scale=1;panX=panY=0;search.value='
 function download(name,type,data){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([data],{type}));a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1200)}
 document.getElementById('svg').onclick=()=>{const copy=svg.cloneNode(true);copy.removeAttribute('style');copy.setAttribute('xmlns',NS);copy.setAttribute('width',copy.viewBox.baseVal.width);copy.setAttribute('height',copy.viewBox.baseVal.height);download('linguistics-mind-map.svg','image/svg+xml;charset=utf-8',new XMLSerializer().serializeToString(copy))};
 document.getElementById('json').onclick=()=>download('linguistics-mind-map.json','application/json;charset=utf-8',JSON.stringify(root,null,2));
-document.getElementById('png').onclick=()=>{const copy=svg.cloneNode(true);copy.removeAttribute('style');copy.setAttribute('xmlns',NS);copy.setAttribute('width',copy.viewBox.baseVal.width);copy.setAttribute('height',copy.viewBox.baseVal.height);const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(copy)],{type:'image/svg+xml'})),img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=img.width*2;c.height=img.height*2;const ctx=c.getContext('2d');ctx.scale(2,2);ctx.fillStyle='#101a29';ctx.fillRect(0,0,img.width,img.height);ctx.drawImage(img,0,0);c.toBlob(b=>{if(b)download('linguistics-mind-map.png','image/png',b);URL.revokeObjectURL(url)})};img.src=url};
+document.getElementById('png').onclick=()=>{const copy=svg.cloneNode(true);copy.removeAttribute('style');copy.setAttribute('xmlns',NS);copy.setAttribute('width',copy.viewBox.baseVal.width);copy.setAttribute('height',copy.viewBox.baseVal.height);const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(copy)],{type:'image/svg+xml'})),img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=img.width*2;c.height=img.height*2;const ctx=c.getContext('2d');ctx.scale(2,2);ctx.fillStyle='#f8f3fc';ctx.fillRect(0,0,img.width,img.height);ctx.drawImage(img,0,0);c.toBlob(b=>{if(b)download('linguistics-mind-map.png','image/png',b);URL.revokeObjectURL(url)})};img.src=url};
 shell.addEventListener('wheel',e=>{e.preventDefault();scale=Math.max(.45,Math.min(2.3,scale*(e.deltaY<0?1.08:.92)));svg.style.transform='translate('+panX+'px,'+panY+'px) scale('+scale+')'},{passive:false});
 shell.addEventListener('pointerdown',e=>{if(e.target.closest('.node'))return;drag={x:e.clientX-panX,y:e.clientY-panY};shell.setPointerCapture(e.pointerId)});
 shell.addEventListener('pointermove',e=>{if(!drag)return;panX=e.clientX-drag.x;panY=e.clientY-drag.y;svg.style.transform='translate('+panX+'px,'+panY+'px) scale('+scale+')'});
